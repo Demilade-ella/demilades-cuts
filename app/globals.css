@@ -15,8 +15,13 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: rgb(117, 76, 76);
   }
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
 }
 
 body {
